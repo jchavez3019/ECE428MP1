@@ -1,0 +1,8 @@
+../../log_files/machine.1.log:8
+../../log_files/machine.2.log:12
+../../log_files/machine.3.log:11
+../../log_files/machine.4.log:18
+../../log_files/machine.5.log:10
+../../log_files/machine.6.log:17
+../../log_files/machine.7.log:16
+../../log_files/machine.8.log:6

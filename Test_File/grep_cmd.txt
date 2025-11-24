@@ -1,0 +1,29 @@
+grep -c '-'
+grep -h PUT
+grep -l GET
+grep -n POST
+grep -i DELETE
+grep -c "compton"
+grep -c 5070
+grep -c 2023:02:44
+grep -c 156\.223\.34\.157
+grep -c "Firefox/3\.6\.9"
+grep -c "2023:1[0-9]:50"
+grep -c "^241"
+grep -c "Firefox.*$"
+grep -c "217.*\.25 "
+grep -c " 50[2-4][0-3] "
+grep -c html
+grep -c www
+grep -c Linux
+grep -c Mozilla
+grep -Ec "GET|DELETE"
+grep -w Chro
+grep -e 5028 -e 5031
+grep -vc "GET\|PUT"
+grep -A 1 "44.147.205.78"
+grep -E "23\.[0-9]{3}\.[0-9]{3}\.116"
+grep -Ec "1\.9\.[2-4]\.20"
+grep -E "143.1(00|53).[0-9]{3}.92"
+grep -Ec "GET.*Firefox"
+grep -Ec "GET.*Mac|PUT.*Mac"

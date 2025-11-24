@@ -1,0 +1,2 @@
+../../log_files/machine.1.log:143.153.150.92 - - [20/Dec/2022:07:42:32 -0500] "GET /app/main/posts HTTP/1.0" 200 5031 "http://dyer.com/privacy/" "Mozilla/5.0 (Windows NT 6.0) AppleWebKit/5312 (KHTML, like Gecko) Chrome/15.0.853.0 Safari/5312"
+../../log_files/machine.1.log:143.100.140.92 - - [10/Feb/2024:05:47:13 -0500] "PUT /wp-content HTTP/1.0" 200 5038 "http://bailey.com/search/blog/tag/search/" "Mozilla/5.0 (X11; Linux i686; rv:1.9.7.20) Gecko/2016-07-16 07:47:13 Firefox/3.6.8"
